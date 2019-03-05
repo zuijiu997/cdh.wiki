@@ -1,0 +1,1 @@
+[cdh避坑指南](http://www.aboutyun.com/thread-21871-1-1.html)
